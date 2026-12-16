@@ -1,6 +1,5 @@
 .venv/
 __pycache__/
-*.mp4
-*.mov
-*.MOV
-*.MP4
+.DS_Store
+*.pdf
+!report/report.pdf

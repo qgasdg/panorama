@@ -54,6 +54,23 @@ def box_sum(img, size):
     return correlate_separable(img, ones, ones)
 
 
+def bilinear_sample(img, xs, ys):
+    """Values of `img` at real-valued positions (xs, ys), by bilinear interpolation.
+
+    Pixel centres are at integer coordinates. Positions outside the image take the value of the
+    nearest edge pixel. xs and ys can have any (matching) shape; the result has the same shape.
+    """
+    h, w = img.shape
+    xs = np.clip(np.asarray(xs, dtype=np.float64), 0, w - 1)
+    ys = np.clip(np.asarray(ys, dtype=np.float64), 0, h - 1)
+    x0 = np.minimum(np.floor(xs).astype(int), w - 2)
+    y0 = np.minimum(np.floor(ys).astype(int), h - 2)
+    fx, fy = xs - x0, ys - y0
+    top = img[y0, x0] * (1 - fx) + img[y0, x0 + 1] * fx
+    bottom = img[y0 + 1, x0] * (1 - fx) + img[y0 + 1, x0 + 1] * fx
+    return top * (1 - fy) + bottom * fy
+
+
 SOBEL_SMOOTH = np.array([1.0, 2.0, 1.0])
 SOBEL_DERIV = np.array([-1.0, 0.0, 1.0])
 

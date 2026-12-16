@@ -13,13 +13,15 @@ from .filters import gaussian_blur, box_sum, sobel_gradients
 
 
 def to_gray_float(img):
-    """uint8 gray or BGR image -> float64 gray in [0, 1]."""
+    """Gray or BGR image -> float64 gray. uint8 input is scaled to [0, 1]; float input is kept
+    as it is (assumed already in [0, 1])."""
     img = np.asarray(img)
+    is_uint8 = img.dtype == np.uint8
     if img.ndim == 3:
         # BGR order (as read by cv2.imread), ITU-R BT.601 weights
         img = img[..., 2] * 0.299 + img[..., 1] * 0.587 + img[..., 0] * 0.114
     img = img.astype(np.float64)
-    return img / 255.0 if img.max() > 1.0 else img
+    return img / 255.0 if is_uint8 else img
 
 
 def image_gradients(gray, sigma_d=1.0):

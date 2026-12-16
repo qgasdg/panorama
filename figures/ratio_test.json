@@ -1,0 +1,45 @@
+{
+  "n_matches": 1230,
+  "n_correct": 533,
+  "median_ratio_correct": 0.36370207366089424,
+  "median_ratio_incorrect": 0.9101551964688228,
+  "pairs": [
+    "down 1.5x",
+    "down 2.0x",
+    "down 3.0x",
+    "rot 15",
+    "rot 30",
+    "rot 90"
+  ],
+  "thresholds": [
+    {
+      "threshold": "off",
+      "kept": 1230,
+      "correct": 533,
+      "precision": 0.43333333333333335,
+      "recall": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "kept": 406,
+      "correct": 363,
+      "precision": 0.8940886699507389,
+      "recall": 0.6810506566604128
+    },
+    {
+      "threshold": 0.75,
+      "kept": 549,
+      "correct": 429,
+      "precision": 0.7814207650273224,
+      "recall": 0.8048780487804879
+    },
+    {
+      "threshold": 0.9,
+      "kept": 825,
+      "correct": 500,
+      "precision": 0.6060606060606061,
+      "recall": 0.9380863039399625
+    }
+  ],
+  "image": "synthetic (seed 1)"
+}
