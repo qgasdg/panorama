@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "experiment": "descriptor",
+  "settings": {
+   "exp": "descriptor",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "lecture",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": false,
+   "normalize": false,
+   "reference": "middle",
+   "band": "lecture",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {},
+   "ratio_value": 0.75,
+   "band_value": "lecture"
+  },
+  "notes": "SIFT, refit, 200 RANSAC seeds. error_checkpoints: checkpoints/set1.json; error_foreground: checkpoints/set1_foreground.json (near railing); error_all: both, weighted by point count. inliers_lower_share: inliers below 5/9 of the height.",
+  "written": "2026-12-15 17:06:45"
+ },
+ "rows": [
+  {
+   "descriptor": "lecture",
+   "pair": "0-1",
+   "inliers_mean": 94.265,
+   "inliers_lower_share": 0.31660925282246044,
+   "error_checkpoints_mean": 1.5934836838850546,
+   "error_checkpoints_std": 0.29134965439625654
+  },
+  {
+   "descriptor": "lecture",
+   "pair": "1-2",
+   "inliers_mean": 77.415,
+   "inliers_lower_share": 0.5352053289237934,
+   "error_checkpoints_mean": 1.5443415902883344,
+   "error_checkpoints_std": 0.20464614705705764,
+   "error_foreground_mean": 33.96153599706778,
+   "error_foreground_std": 0.22902473988375605,
+   "error_all_mean": 10.806397135082461
+  },
+  {
+   "descriptor": "interp",
+   "pair": "0-1",
+   "inliers_mean": 113.455,
+   "inliers_lower_share": 0.3645710107837879,
+   "error_checkpoints_mean": 1.702825634731679,
+   "error_checkpoints_std": 0.2805296311600306
+  },
+  {
+   "descriptor": "interp",
+   "pair": "1-2",
+   "inliers_mean": 88.86,
+   "inliers_lower_share": 0.4739521813048841,
+   "error_checkpoints_mean": 1.5137928395408755,
+   "error_checkpoints_std": 0.14701936823570766,
+   "error_foreground_mean": 34.03597634020571,
+   "error_foreground_std": 0.2944910121153116,
+   "error_all_mean": 10.805845268302257
+  },
+  {
+   "descriptor": "final",
+   "pair": "0-1",
+   "inliers_mean": 151.545,
+   "inliers_lower_share": 0.3826309007159597,
+   "error_checkpoints_mean": 1.632018276006355,
+   "error_checkpoints_std": 0.22812479666380694
+  },
+  {
+   "descriptor": "final",
+   "pair": "1-2",
+   "inliers_mean": 107.705,
+   "inliers_lower_share": 0.43715953742694696,
+   "error_checkpoints_mean": 1.4694758191217028,
+   "error_checkpoints_std": 0.045595016488117576,
+   "error_foreground_mean": 33.916595983167106,
+   "error_foreground_std": 0.16673124629771804,
+   "error_all_mean": 10.740081580277533
+  }
+ ]
+}

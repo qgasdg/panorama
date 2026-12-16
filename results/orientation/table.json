@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "experiment": "orientation",
+  "settings": {
+   "exp": "orientation",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "lecture",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": false,
+   "normalize": false,
+   "reference": "middle",
+   "band": "lecture",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {},
+   "ratio_value": 0.75,
+   "band_value": "lecture"
+  },
+  "notes": "True correspondences between adjacent frames (refit H, 1.5 px, same octave and layer). lecture_*: share whose 10-degree bins agree / differ by one bin / differ more. interp_*: absolute difference of the interpolated orientations.",
+  "written": "2026-12-15 17:06:49"
+ },
+ "rows": [
+  {
+   "pair": "0-1",
+   "true_pairs": 124,
+   "rotation_by_H_median_deg": 0.7442169341028659,
+   "lecture_same_bin": 0.6370967741935484,
+   "lecture_one_bin_apart": 0.18548387096774194,
+   "lecture_further": 0.1774193548387097,
+   "interp_median_deg": 2.3395425423852885,
+   "interp_within_5deg": 0.6532258064516129,
+   "interp_further_11deg": 0.18548387096774194
+  },
+  {
+   "pair": "1-2",
+   "true_pairs": 101,
+   "rotation_by_H_median_deg": 1.0686407150583932,
+   "lecture_same_bin": 0.5643564356435643,
+   "lecture_one_bin_apart": 0.22772277227722773,
+   "lecture_further": 0.2079207920792079,
+   "interp_median_deg": 2.659719725261027,
+   "interp_within_5deg": 0.6534653465346535,
+   "interp_further_11deg": 0.22772277227722773
+  }
+ ]
+}

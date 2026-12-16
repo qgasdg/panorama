@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "experiment": "E1a",
+  "settings": {
+   "exp": "E1a",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Correct matches: adjacent pairs against the check-point homography (or RANSAC inliers if there are no check points), downscaled copies against the known transform. median_error, within_10px: transfer error of every match against the check-point H. _above, _below: matches above and below row 400 of the first frame (the near railing is below); far_miss: share of them with an error over 60 px.",
+  "written": "2026-12-15 18:06:49"
+ },
+ "rows": [
+  {
+   "detector": "harris",
+   "pair": "0-1",
+   "kp_a": 1173,
+   "kp_b": 1003,
+   "matches": 298,
+   "correct": 201,
+   "precision": 0.674496644295302,
+   "truth": "check-point H, 3.0 px",
+   "median_error": 1.4139421402267356,
+   "within_10px": 0.8758389261744967,
+   "matches_above": 182,
+   "precision_above": 0.8461538461538461,
+   "matches_below": 116,
+   "precision_below": 0.4051724137931034,
+   "far_miss_above": 0.04945054945054945,
+   "far_miss_below": 0.13793103448275862
+  },
+  {
+   "detector": "harris",
+   "pair": "1-2",
+   "kp_a": 1003,
+   "kp_b": 727,
+   "matches": 206,
+   "correct": 111,
+   "precision": 0.5388349514563107,
+   "truth": "check-point H, 3.0 px",
+   "median_error": 2.9183293307763103,
+   "within_10px": 0.8446601941747572,
+   "matches_above": 127,
+   "precision_above": 0.6456692913385826,
+   "matches_below": 79,
+   "precision_below": 0.3670886075949367,
+   "far_miss_above": 0.10236220472440945,
+   "far_miss_below": 0.10126582278481013
+  },
+  {
+   "detector": "harris",
+   "pair": "down 1.5x",
+   "kp_a": 1004,
+   "kp_b": 640,
+   "matches": 59,
+   "correct": 33,
+   "precision": 0.559322033898305,
+   "truth": "test_pairs.py, 2 px"
+  },
+  {
+   "detector": "harris",
+   "pair": "down 2.0x",
+   "kp_a": 1004,
+   "kp_b": 466,
+   "matches": 28,
+   "correct": 5,
+   "precision": 0.17857142857142858,
+   "truth": "test_pairs.py, 2 px"
+  },
+  {
+   "detector": "harris",
+   "pair": "down 3.0x",
+   "kp_a": 1004,
+   "kp_b": 234,
+   "matches": 24,
+   "correct": 0,
+   "precision": 0.0,
+   "truth": "test_pairs.py, 2 px"
+  },
+  {
+   "detector": "sift",
+   "pair": "0-1",
+   "kp_a": 1252,
+   "kp_b": 1222,
+   "matches": 244,
+   "correct": 110,
+   "precision": 0.45081967213114754,
+   "truth": "check-point H, 3.0 px",
+   "median_error": 3.803878478987828,
+   "within_10px": 0.680327868852459,
+   "matches_above": 114,
+   "precision_above": 0.7807017543859649,
+   "matches_below": 130,
+   "precision_below": 0.16153846153846155,
+   "far_miss_above": 0.08771929824561403,
+   "far_miss_below": 0.4307692307692308
+  },
+  {
+   "detector": "sift",
+   "pair": "1-2",
+   "kp_a": 1222,
+   "kp_b": 1052,
+   "matches": 175,
+   "correct": 65,
+   "precision": 0.37142857142857144,
+   "truth": "check-point H, 3.0 px",
+   "median_error": 4.64340573808517,
+   "within_10px": 0.6342857142857142,
+   "matches_above": 70,
+   "precision_above": 0.7142857142857143,
+   "matches_below": 105,
+   "precision_below": 0.14285714285714285,
+   "far_miss_above": 0.08571428571428572,
+   "far_miss_below": 0.5047619047619047
+  },
+  {
+   "detector": "sift",
+   "pair": "down 1.5x",
+   "kp_a": 1220,
+   "kp_b": 573,
+   "matches": 437,
+   "correct": 333,
+   "precision": 0.7620137299771167,
+   "truth": "test_pairs.py, 2 px"
+  },
+  {
+   "detector": "sift",
+   "pair": "down 2.0x",
+   "kp_a": 1220,
+   "kp_b": 340,
+   "matches": 318,
+   "correct": 259,
+   "precision": 0.8144654088050315,
+   "truth": "test_pairs.py, 2 px"
+  },
+  {
+   "detector": "sift",
+   "pair": "down 3.0x",
+   "kp_a": 1220,
+   "kp_b": 202,
+   "matches": 186,
+   "correct": 130,
+   "precision": 0.6989247311827957,
+   "truth": "test_pairs.py, 2 px"
+  }
+ ]
+}

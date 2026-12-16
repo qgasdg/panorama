@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "experiment": "final/set1_sift_final",
+  "settings": {
+   "exp": "final",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Final panorama of set1 with sift. reproj_to_next: reprojection error (px) of the pair H on the check points.",
+  "written": "2026-12-15 17:09:04"
+ },
+ "rows": [
+  {
+   "frame": 0,
+   "inliers_to_next": 151,
+   "stretch": 1.5753586195470701,
+   "H_to_canvas": "[[0.209004, 0.010426, 1566.769441], [-0.18875, 0.859241, 242.735971], [-0.000341, -2e-06, 1.0]]",
+   "reproj_to_next": 1.7329242368091786
+  },
+  {
+   "frame": 1,
+   "inliers_to_next": 107,
+   "stretch": 1.0,
+   "H_to_canvas": "[[1.0, 0.0, 1054.0], [0.0, 1.0, 202.0], [0.0, 0.0, 1.0]]",
+   "reproj_to_next": 1.4466147960032305
+  },
+  {
+   "frame": 2,
+   "inliers_to_next": "",
+   "stretch": 1.680695591205155,
+   "H_to_canvas": "[[2.555668, -0.064127, 46.708765], [0.395327, 1.573451, 0.692133], [0.000675, -2.3e-05, 1.0]]"
+  }
+ ]
+}

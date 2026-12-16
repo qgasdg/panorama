@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "experiment": "E2",
+  "settings": {
+   "exp": "E2",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "lecture",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": false,
+   "normalize": false,
+   "reference": "middle",
+   "band": "lecture",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {},
+   "ratio_value": 0.75,
+   "band_value": "lecture"
+  },
+  "notes": "Iterations needed: N = log(1 - 0.99) / log(1 - w^4) with w the inlier ratio found.",
+  "written": "2026-12-15 17:04:28"
+ },
+ "rows": [
+  {
+   "ratio": "off",
+   "pair": "0-1",
+   "matches": 1222,
+   "inliers": 12,
+   "inlier_ratio": 0.009819967266775777,
+   "iterations_needed": 495228374.0
+  },
+  {
+   "ratio": "off",
+   "pair": "1-2",
+   "matches": 1052,
+   "inliers": 12,
+   "inlier_ratio": 0.011406844106463879,
+   "iterations_needed": 272009241.0
+  },
+  {
+   "ratio": 0.6,
+   "pair": "0-1",
+   "matches": 87,
+   "inliers": 61,
+   "inlier_ratio": 0.7011494252873564,
+   "iterations_needed": 17.0
+  },
+  {
+   "ratio": 0.6,
+   "pair": "1-2",
+   "matches": 66,
+   "inliers": 49,
+   "inlier_ratio": 0.7424242424242424,
+   "iterations_needed": 13.0
+  },
+  {
+   "ratio": 0.75,
+   "pair": "0-1",
+   "matches": 194,
+   "inliers": 88,
+   "inlier_ratio": 0.4536082474226804,
+   "iterations_needed": 107.0
+  },
+  {
+   "ratio": 0.75,
+   "pair": "1-2",
+   "matches": 156,
+   "inliers": 76,
+   "inlier_ratio": 0.48717948717948717,
+   "iterations_needed": 80.0
+  },
+  {
+   "ratio": 0.9,
+   "pair": "0-1",
+   "matches": 524,
+   "inliers": 64,
+   "inlier_ratio": 0.12213740458015267,
+   "iterations_needed": 20693.0
+  },
+  {
+   "ratio": 0.9,
+   "pair": "1-2",
+   "matches": 433,
+   "inliers": 39,
+   "inlier_ratio": 0.09006928406466513,
+   "iterations_needed": 69973.0
+  }
+ ]
+}

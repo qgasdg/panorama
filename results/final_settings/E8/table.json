@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "experiment": "E8",
+  "settings": {
+   "exp": "E8",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "stretch: area of the warped frame / its own area.",
+  "written": "2026-12-15 17:08:53"
+ },
+ "rows": [
+  {
+   "reference": "first",
+   "ref_index": 0,
+   "canvas_w": 8909,
+   "canvas_h": 4603,
+   "canvas_mpx": 41.008127,
+   "stretch_first": 1.0,
+   "stretch_last": 21.059627966358125,
+   "stretch_max": 21.059627966358125
+  },
+  {
+   "reference": "middle",
+   "ref_index": 1,
+   "canvas_w": 3272,
+   "canvas_h": 1152,
+   "canvas_mpx": 3.769344,
+   "stretch_first": 1.5753586195470701,
+   "stretch_last": 1.680695591205155,
+   "stretch_max": 1.680695591205155
+  }
+ ]
+}

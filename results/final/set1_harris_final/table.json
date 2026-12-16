@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "experiment": "final/set1_harris_final",
+  "settings": {
+   "exp": "final",
+   "set": "set1",
+   "detector": "harris",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Final panorama of set1 with harris. reproj_to_next: reprojection error (px) of the pair H on the check points.",
+  "written": "2026-12-15 17:09:06"
+ },
+ "rows": [
+  {
+   "frame": 0,
+   "inliers_to_next": 257,
+   "stretch": 1.5979071998378012,
+   "H_to_canvas": "[[0.190738, 0.021957, 1588.755068], [-0.194406, 0.864865, 249.0681], [-0.000346, 5e-06, 1.0]]",
+   "reproj_to_next": 1.3189242235531293
+  },
+  {
+   "frame": 1,
+   "inliers_to_next": 172,
+   "stretch": 1.0,
+   "H_to_canvas": "[[1.0, 0.0, 1076.0], [0.0, 1.0, 209.0], [0.0, 0.0, 1.0]]",
+   "reproj_to_next": 1.5536112509166684
+  },
+  {
+   "frame": 2,
+   "inliers_to_next": "",
+   "stretch": 1.7038381803768912,
+   "H_to_canvas": "[[2.597744, -0.087054, 63.474489], [0.408707, 1.57485, 3.672415], [0.000689, -3.6e-05, 1.0]]"
+  }
+ ]
+}

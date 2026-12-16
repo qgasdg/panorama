@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "experiment": "E3",
+  "settings": {
+   "exp": "E3",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Reprojection error (px) on the check points, mean and std over 200 RANSAC seeds.",
+  "written": "2026-12-15 17:08:21"
+ },
+ "rows": [
+  {
+   "model": "4-point",
+   "normalize": false,
+   "pair": "0-1",
+   "error_mean": 2.032988008149074,
+   "error_std": 0.7055235370522687,
+   "runs": 200
+  },
+  {
+   "model": "4-point",
+   "normalize": false,
+   "pair": "1-2",
+   "error_mean": 1.9407577193101144,
+   "error_std": 0.44432769078605155,
+   "runs": 200
+  },
+  {
+   "model": "4-point",
+   "normalize": true,
+   "pair": "0-1",
+   "error_mean": 2.008541673208525,
+   "error_std": 0.6905065830783667,
+   "runs": 200
+  },
+  {
+   "model": "4-point",
+   "normalize": true,
+   "pair": "1-2",
+   "error_mean": 1.9246380111154644,
+   "error_std": 0.4377624502184079,
+   "runs": 200
+  },
+  {
+   "model": "refit",
+   "normalize": false,
+   "pair": "0-1",
+   "error_mean": 1.632018276006355,
+   "error_std": 0.22812479666380694,
+   "runs": 200
+  },
+  {
+   "model": "refit",
+   "normalize": false,
+   "pair": "1-2",
+   "error_mean": 1.4694758191217028,
+   "error_std": 0.045595016488117576,
+   "runs": 200
+  },
+  {
+   "model": "refit",
+   "normalize": true,
+   "pair": "0-1",
+   "error_mean": 1.6239018551971127,
+   "error_std": 0.22308458431140435,
+   "runs": 200
+  },
+  {
+   "model": "refit",
+   "normalize": true,
+   "pair": "1-2",
+   "error_mean": 1.4737140026916797,
+   "error_std": 0.045747819231747776,
+   "runs": 200
+  }
+ ]
+}

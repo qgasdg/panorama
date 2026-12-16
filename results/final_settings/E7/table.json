@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "experiment": "E7",
+  "settings": {
+   "exp": "E7",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "accumulated error: reprojection error of the chained homography from the first to the last frame, on checkpoints/set1_e7.json 'first-last'. Inliers per pair and accumulated error over 200 RANSAC seeds.",
+  "written": "2026-12-15 17:30:11"
+ },
+ "rows": [
+  {
+   "every": 5,
+   "frames": 37,
+   "pairs": 36,
+   "inliers_min": 421,
+   "inliers_mean": 559.0198611111111,
+   "inliers_max": 683,
+   "accumulated_error_mean": 9.629747296302831,
+   "accumulated_error_std": 0.20300700303408103,
+   "accumulated_error_min": 9.146584268273113,
+   "accumulated_error_max": 10.129109435913923,
+   "runs": 200
+  },
+  {
+   "every": 15,
+   "frames": 13,
+   "pairs": 12,
+   "inliers_min": 288,
+   "inliers_mean": 418.30916666666667,
+   "inliers_max": 552,
+   "accumulated_error_mean": 6.975277675595854,
+   "accumulated_error_std": 0.9942135948204625,
+   "accumulated_error_min": 3.4020032616454516,
+   "accumulated_error_max": 10.314011651708213,
+   "runs": 200
+  },
+  {
+   "every": 30,
+   "frames": 7,
+   "pairs": 6,
+   "inliers_min": 218,
+   "inliers_mean": 313.675,
+   "inliers_max": 425,
+   "accumulated_error_mean": 1.666292341184756,
+   "accumulated_error_std": 0.21343226874034593,
+   "accumulated_error_min": 1.289420764787383,
+   "accumulated_error_max": 2.364641592904322,
+   "runs": 200
+  },
+  {
+   "every": 60,
+   "frames": 4,
+   "pairs": 3,
+   "inliers_min": 127,
+   "inliers_mean": 201.24,
+   "inliers_max": 264,
+   "accumulated_error_mean": 2.2756184931859433,
+   "accumulated_error_std": 0.497040410871666,
+   "accumulated_error_min": 1.3715703253577876,
+   "accumulated_error_max": 4.119217533986161,
+   "runs": 200
+  }
+ ]
+}

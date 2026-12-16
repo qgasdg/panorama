@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "experiment": "E5",
+  "settings": {
+   "exp": "E5",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Holes: canvas pixels inside the warped frame (inverse-warping footprint) that received no value. Canvas of the chained panorama.",
+  "written": "2026-12-15 17:08:30"
+ },
+ "rows": [
+  {
+   "frame": 0,
+   "method": "forward",
+   "interp": "nearest",
+   "footprint_px": 1448698,
+   "holes": 586393,
+   "hole_fraction": 0.4047724232379695
+  },
+  {
+   "frame": 0,
+   "method": "forward",
+   "interp": "bilinear",
+   "footprint_px": 1448698,
+   "holes": 22296,
+   "hole_fraction": 0.015390371216085065
+  },
+  {
+   "frame": 0,
+   "method": "inverse",
+   "interp": "nearest",
+   "footprint_px": 1448698,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 0,
+   "method": "inverse",
+   "interp": "bilinear",
+   "footprint_px": 1448698,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 1,
+   "method": "forward",
+   "interp": "nearest",
+   "footprint_px": 921600,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 1,
+   "method": "forward",
+   "interp": "bilinear",
+   "footprint_px": 921600,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 1,
+   "method": "inverse",
+   "interp": "nearest",
+   "footprint_px": 921600,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 1,
+   "method": "inverse",
+   "interp": "bilinear",
+   "footprint_px": 921600,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 2,
+   "method": "forward",
+   "interp": "nearest",
+   "footprint_px": 1545569,
+   "holes": 684920,
+   "hole_fraction": 0.4431507101915217
+  },
+  {
+   "frame": 2,
+   "method": "forward",
+   "interp": "bilinear",
+   "footprint_px": 1545569,
+   "holes": 52514,
+   "hole_fraction": 0.0339771307524931
+  },
+  {
+   "frame": 2,
+   "method": "inverse",
+   "interp": "nearest",
+   "footprint_px": 1545569,
+   "holes": 0,
+   "hole_fraction": 0.0
+  },
+  {
+   "frame": 2,
+   "method": "inverse",
+   "interp": "bilinear",
+   "footprint_px": 1545569,
+   "holes": 0,
+   "hole_fraction": 0.0
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "seconds_per_frame_median_of_3": {
+  "harris": 0.21306337500209338,
+  "sift": 0.459506291001162
+ },
+ "frame_size": [
+  720,
+  1280
+ ],
+ "note": "machine-dependent; not part of the reproducibility check"
+}

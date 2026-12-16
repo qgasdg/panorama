@@ -1,0 +1,319 @@
+{
+ "meta": {
+  "experiment": "E1b",
+  "settings": {
+   "exp": "E1b",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "SIFT variants on the test copies of the middle frame (test_pairs.py, 2 px). study add: improvements added one at a time (cumulative). study remove: each improvement taken out of the final version.",
+  "written": "2026-12-15 17:07:06"
+ },
+ "rows": [
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "down 1.5x",
+   "matches": 175,
+   "correct": 49,
+   "precision": 0.28
+  },
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "down 2.0x",
+   "matches": 304,
+   "correct": 231,
+   "precision": 0.7598684210526315
+  },
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "down 3.0x",
+   "matches": 110,
+   "correct": 26,
+   "precision": 0.23636363636363636
+  },
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "rot 15",
+   "matches": 239,
+   "correct": 164,
+   "precision": 0.6861924686192469
+  },
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "rot 30",
+   "matches": 578,
+   "correct": 487,
+   "precision": 0.842560553633218
+  },
+  {
+   "study": "add",
+   "variant": "lecture baseline",
+   "pair": "rot 90",
+   "matches": 671,
+   "correct": 607,
+   "precision": 0.9046199701937406
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "down 1.5x",
+   "matches": 152,
+   "correct": 44,
+   "precision": 0.2894736842105263
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "down 2.0x",
+   "matches": 329,
+   "correct": 240,
+   "precision": 0.729483282674772
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "down 3.0x",
+   "matches": 96,
+   "correct": 27,
+   "precision": 0.28125
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "rot 15",
+   "matches": 367,
+   "correct": 295,
+   "precision": 0.8038147138964578
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "rot 30",
+   "matches": 582,
+   "correct": 492,
+   "precision": 0.845360824742268
+  },
+  {
+   "study": "add",
+   "variant": "+ orientation peak interpolation",
+   "pair": "rot 90",
+   "matches": 662,
+   "correct": 603,
+   "precision": 0.9108761329305136
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "down 1.5x",
+   "matches": 437,
+   "correct": 333,
+   "precision": 0.7620137299771167
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "down 2.0x",
+   "matches": 318,
+   "correct": 259,
+   "precision": 0.8144654088050315
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "down 3.0x",
+   "matches": 186,
+   "correct": 130,
+   "precision": 0.6989247311827957
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "rot 15",
+   "matches": 378,
+   "correct": 316,
+   "precision": 0.8359788359788359
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "rot 30",
+   "matches": 575,
+   "correct": 491,
+   "precision": 0.8539130434782609
+  },
+  {
+   "study": "add",
+   "variant": "+ scale-proportional window",
+   "pair": "rot 90",
+   "matches": 650,
+   "correct": 604,
+   "precision": 0.9292307692307692
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "down 1.5x",
+   "matches": 437,
+   "correct": 333,
+   "precision": 0.7620137299771167
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "down 2.0x",
+   "matches": 318,
+   "correct": 259,
+   "precision": 0.8144654088050315
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "down 3.0x",
+   "matches": 186,
+   "correct": 130,
+   "precision": 0.6989247311827957
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "rot 15",
+   "matches": 378,
+   "correct": 316,
+   "precision": 0.8359788359788359
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "rot 30",
+   "matches": 575,
+   "correct": 491,
+   "precision": 0.8539130434782609
+  },
+  {
+   "study": "remove",
+   "variant": "final",
+   "pair": "rot 90",
+   "matches": 650,
+   "correct": 604,
+   "precision": 0.9292307692307692
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "down 1.5x",
+   "matches": 452,
+   "correct": 328,
+   "precision": 0.7256637168141593
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "down 2.0x",
+   "matches": 301,
+   "correct": 242,
+   "precision": 0.8039867109634552
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "down 3.0x",
+   "matches": 204,
+   "correct": 128,
+   "precision": 0.6274509803921569
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "rot 15",
+   "matches": 261,
+   "correct": 203,
+   "precision": 0.7777777777777778
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "rot 30",
+   "matches": 573,
+   "correct": 490,
+   "precision": 0.8551483420593369
+  },
+  {
+   "study": "remove",
+   "variant": "final - interp_peak",
+   "pair": "rot 90",
+   "matches": 642,
+   "correct": 605,
+   "precision": 0.942367601246106
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "down 1.5x",
+   "matches": 152,
+   "correct": 44,
+   "precision": 0.2894736842105263
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "down 2.0x",
+   "matches": 329,
+   "correct": 240,
+   "precision": 0.729483282674772
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "down 3.0x",
+   "matches": 96,
+   "correct": 27,
+   "precision": 0.28125
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "rot 15",
+   "matches": 367,
+   "correct": 295,
+   "precision": 0.8038147138964578
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "rot 30",
+   "matches": 582,
+   "correct": 492,
+   "precision": 0.845360824742268
+  },
+  {
+   "study": "remove",
+   "variant": "final - scale_window",
+   "pair": "rot 90",
+   "matches": 662,
+   "correct": 603,
+   "precision": 0.9108761329305136
+  }
+ ]
+}

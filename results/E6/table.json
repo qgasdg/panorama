@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "experiment": "E6",
+  "settings": {
+   "exp": "E6",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "lecture",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": false,
+   "normalize": false,
+   "reference": "middle",
+   "band": "lecture",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {},
+   "ratio_value": 0.75,
+   "band_value": "lecture"
+  },
+  "notes": "seam_step: mean |delta alpha| * |I1 - I2| where alpha changes in the overlap (gray levels); ghosting: mean 2 min(alpha, 1 - alpha) |I1 - I2| over the overlap. Our measures.",
+  "written": "2026-12-15 17:05:48"
+ },
+ "rows": [
+  {
+   "band": "0",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 13.441641339278238,
+   "seam_step_p99": 43.98857424144282,
+   "ghosting": 0.0
+  },
+  {
+   "band": "0",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.224862916319612,
+   "seam_step": 14.673888983640968,
+   "seam_step_p99": 34.924454854544095,
+   "ghosting": 0.0
+  },
+  {
+   "band": "10",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 2.0056090756881844,
+   "seam_step_p99": 21.080398277356178,
+   "ghosting": 0.09278285739098019
+  },
+  {
+   "band": "10",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.224862916319612,
+   "seam_step": 2.233537070818544,
+   "seam_step_p99": 18.340831206638057,
+   "ghosting": 0.11107876491775838
+  },
+  {
+   "band": "50",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 0.44464935206790573,
+   "seam_step_p99": 2.3331018914026704,
+   "ghosting": 0.4560544739842016
+  },
+  {
+   "band": "50",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.224862916319612,
+   "seam_step": 0.4889057751298429,
+   "seam_step_p99": 2.192355129840414,
+   "ghosting": 0.5529169323903403
+  },
+  {
+   "band": "200",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 0.11241982279212467,
+   "seam_step_p99": 0.4354588376952548,
+   "ghosting": 1.8386976015475507
+  },
+  {
+   "band": "200",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.224862916319612,
+   "seam_step": 0.1283099540389051,
+   "seam_step_p99": 0.4514590279800267,
+   "ghosting": 2.351086621622112
+  },
+  {
+   "band": "overlap",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 0.03309010618737155,
+   "seam_step_p99": 0.19204055589252436,
+   "ghosting": 6.868541385756344
+  },
+  {
+   "band": "overlap",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.156719599940194,
+   "seam_step": 0.03515600169288374,
+   "seam_step_p99": 0.21726918853488691,
+   "ghosting": 7.474502246628979
+  },
+  {
+   "band": "lecture",
+   "step": "0 + 1",
+   "overlap_px": 529596,
+   "diff_mean": 14.626163347564804,
+   "seam_step": 6.739863742538588,
+   "seam_step_p99": 33.95170818194993,
+   "ghosting": 14.626163347564804
+  },
+  {
+   "band": "lecture",
+   "step": "0..1 + 2",
+   "overlap_px": 498491,
+   "diff_mean": 14.352220280169593,
+   "seam_step": 6.89684167246849,
+   "seam_step_p99": 39.73728958666407,
+   "ghosting": 14.352220280169593
+  }
+ ]
+}

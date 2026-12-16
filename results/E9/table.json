@@ -1,0 +1,39 @@
+{
+ "meta": {
+  "experiment": "E9",
+  "settings": {
+   "exp": "E9",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "lecture",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": false,
+   "normalize": false,
+   "reference": "middle",
+   "band": "lecture",
+   "seed": 0,
+   "results": "results",
+   "truth_tol": 3.0,
+   "descriptor_opts": {},
+   "ratio_value": 0.75,
+   "band_value": "lecture"
+  },
+  "notes": "Set 2 (walking past a near object) through the same pipeline. reproj_error: all check points; _far: the buildings; _railing: the near railing (checkpoints/set2.json, last two points).",
+  "written": "2026-12-15 17:16:31"
+ },
+ "rows": [
+  {
+   "pair": "0-1",
+   "matches": 155,
+   "inliers": 22,
+   "inlier_ratio": 0.14193548387096774,
+   "iterations_needed": 11345.0,
+   "inlier_error_mean": 1.5584404353570411,
+   "reproj_error": 250.66160280873663,
+   "reproj_error_far": 8.506364591566301,
+   "reproj_error_railing": 613.8944601344922
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "experiment": "E2",
+  "settings": {
+   "exp": "E2",
+   "set": "set1",
+   "detector": "sift",
+   "descriptor": "final",
+   "ratio": "0.75",
+   "iters": 500,
+   "tau": 3.0,
+   "refit": true,
+   "normalize": false,
+   "reference": "middle",
+   "band": "50",
+   "seed": 0,
+   "results": "results/final_settings",
+   "truth_tol": 3.0,
+   "descriptor_opts": {
+    "interp_peak": true,
+    "scale_window": true
+   },
+   "ratio_value": 0.75,
+   "band_value": 50.0
+  },
+  "notes": "Iterations needed: N = log(1 - 0.99) / log(1 - w^4) with w the inlier ratio found.",
+  "written": "2026-12-15 17:07:09"
+ },
+ "rows": [
+  {
+   "ratio": "off",
+   "pair": "0-1",
+   "matches": 1222,
+   "inliers": 16,
+   "inlier_ratio": 0.01309328968903437,
+   "iterations_needed": 156693352.0
+  },
+  {
+   "ratio": "off",
+   "pair": "1-2",
+   "matches": 1052,
+   "inliers": 18,
+   "inlier_ratio": 0.017110266159695818,
+   "iterations_needed": 53730219.0
+  },
+  {
+   "ratio": 0.6,
+   "pair": "0-1",
+   "matches": 129,
+   "inliers": 105,
+   "inlier_ratio": 0.813953488372093,
+   "iterations_needed": 8.0
+  },
+  {
+   "ratio": 0.6,
+   "pair": "1-2",
+   "matches": 86,
+   "inliers": 74,
+   "inlier_ratio": 0.8604651162790697,
+   "iterations_needed": 6.0
+  },
+  {
+   "ratio": 0.75,
+   "pair": "0-1",
+   "matches": 244,
+   "inliers": 151,
+   "inlier_ratio": 0.6188524590163934,
+   "iterations_needed": 30.0
+  },
+  {
+   "ratio": 0.75,
+   "pair": "1-2",
+   "matches": 175,
+   "inliers": 107,
+   "inlier_ratio": 0.6114285714285714,
+   "iterations_needed": 31.0
+  },
+  {
+   "ratio": 0.9,
+   "pair": "0-1",
+   "matches": 543,
+   "inliers": 188,
+   "inlier_ratio": 0.3462246777163904,
+   "iterations_needed": 319.0
+  },
+  {
+   "ratio": 0.9,
+   "pair": "1-2",
+   "matches": 445,
+   "inliers": 111,
+   "inlier_ratio": 0.24943820224719102,
+   "iterations_needed": 1188.0
+  }
+ ]
+}
